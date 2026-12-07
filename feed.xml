@@ -29,6 +29,20 @@ rel="self" type="application/rss+xml" />
         <itunes:explicit>true</itunes:explicit>
         
         <item>
+            <title>Budget Battle part 1: the Shape of Things</title>
+            <link>https://millcityhall.com/episodes/2026-12-07-budget-part-1/index.html</link>
+            <description><![CDATA[
+                <p>Ahead of the final budget hearing on Dec 15, we discussed how the battle is shaping up. What is driving costs, and what are the options for city leaders to solve those challenges inside, or outside of the city? This means we talked about the growth of spending on Police, including research that shows MPD to be especially expensive on a per-officer basis. We also challenge the political framing of forced vs chosen line items, and the phenomenon of budget hawks vs budget peacocks. Recorded 12/2/26.</p>
+                <p><a href="https://millcityhall.com/episodes/2026-12-07-budget-part-1/index.html">Read the show notes and find links for further reading</a></p>
+                ]]>
+            </description>
+            <pubDate>Mon, 07 Dec 2026 21:05:00 +0000</pubDate>
+            <enclosure url="https://millcityhall-downloads.b-cdn.net/261202-budget-part-1.mp3" length="73348600" type="audio/mpeg"/>
+            <guid>https://millcityhall.com/episodes/2026-12-07-budget-part-1/index.html</guid>
+            <itunes:duration>4584</itunes:duration>
+        </item>
+        
+        <item>
             <title>Defend the MN15, with Emmett Doyle</title>
             <link>https://millcityhall.com/episodes/2026-11-23-mn15/index.html</link>
             <description><![CDATA[
