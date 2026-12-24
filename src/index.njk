@@ -38,7 +38,7 @@ title: "a Minneapolis Politics Podcast"
     <div class="episode-description">
         {{ episode.data.description }}
     </div>
-    <audio class="audio-player" controls>
+    <audio class="audio-player" preload="none" controls>
         <source src="{{ episode.data.audioUrl }}" type="audio/mpeg">
         Your browser does not support the audio element.
     </audio>
