@@ -19,4 +19,29 @@ layout: base.njk
             <a href="{{ audioUrl }}" download>Download Episode (MP3)</a>
         </div>
     </div>
+
+    {% set transcript = transcripts[audioUrl | audioSlug] %}
+    {% if transcript %}
+    <details class="episode-transcript" id="transcript">
+        <summary>Transcript</summary>
+        <p class="transcript-note">Select a time to play the episode from that point.</p>
+        {% for turn in transcript.turns %}
+        <section class="transcript-turn">
+            <cite>{{ turn.speaker }}</cite>
+            {% for paragraph in turn.paragraphs %}
+            <p><button type="button" class="transcript-time" data-start="{{ paragraph.startTime }}" aria-label="Play from {{ paragraph.startTime | timestamp }}"><time>{{ paragraph.startTime | timestamp }}</time></button> {{ paragraph.text }}</p>
+            {% endfor %}
+        </section>
+        {% endfor %}
+    </details>
+    <script>
+    document.getElementById('transcript').addEventListener('click', function(event) {
+        const button = event.target.closest('.transcript-time');
+        if (!button) return;
+        const player = document.querySelector('.episode-player audio');
+        player.currentTime = Number(button.dataset.start);
+        player.play();
+    });
+    </script>
+    {% endif %}
 </article> 

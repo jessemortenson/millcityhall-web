@@ -44,6 +44,10 @@ rel="self" type="application/rss+xml" />
             <enclosure url="{{ episode.data.audioUrl }}" length="{{ episode.data.audioFileSize }}" type="audio/mpeg"/>
             <guid>{{ site.url}}{{ episode.data.permalink }}</guid>
             <itunes:duration>{{ episode.data.duration }}</itunes:duration>
+            {%- set audioSlug = episode.data.audioUrl | audioSlug %}
+            {%- if transcripts[audioSlug] %}
+            <podcast:transcript url="{{ site.url }}/transcripts/{{ audioSlug | urlencode }}.vtt" type="text/vtt" language="en-us" />
+            {%- endif %}
         </item>
         {% endfor %}
     </channel>

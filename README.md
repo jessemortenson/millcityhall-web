@@ -17,6 +17,27 @@ https://github.com/jessemortenson/millcityhall-web/
 
 Uses github pages and a github actions workflow to build. Simply push to `main`
 
+## Preparing episode audio
+
+Run this on the exported mp3 before uploading and transcribing it:
+
+```
+ffmpeg -i in.mp3 -map 0 -c copy -write_xing 1 out.mp3
+```
+
+It adds a header with the exact length, without re-encoding. Without it, players guess where to jump to, and
+transcript timestamps can play from the wrong spot (17 seconds late near the end of a 2-hour episode).
+
+Give the output the episode's final filename, then use that same file for the upload, the transcript, and the
+episode's `audioFileSize` and `duration`.
+
+## Transcripts
+
+`src/transcripts/` is generated from the podcast-promoter repo with
+`uv run scripts/transcribe.py publish <slug>`. The files are matched to an episode by the filename in its
+`audioUrl`, and add a transcript to the episode page and the feed. To correct one, edit it in podcast-promoter
+and publish it again.
+
 ## Podcast feed validation and reference
 
 * [Cast Feed Validator](https://www.castfeedvalidator.com/validate.php?url=https://millcityhall.com/feed.xml)
