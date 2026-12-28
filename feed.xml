@@ -40,6 +40,7 @@ rel="self" type="application/rss+xml" />
             <enclosure url="https://millcityhall-downloads.b-cdn.net/261216-budget-passed.mp3" length="126700407" type="audio/mpeg"/>
             <guid>https://millcityhall.com/episodes/2026-12-22-budget-passes/index.html</guid>
             <itunes:duration>7918</itunes:duration>
+            <podcast:transcript url="https://millcityhall.com/transcripts/261216-budget-passed.vtt" type="text/vtt" language="en-us" />
         </item>
         
         <item>

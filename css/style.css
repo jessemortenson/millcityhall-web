@@ -243,6 +243,39 @@ body.not-homepage header h3 {
   background-color: #1e3d7a;
 }
 
+.episode-transcript summary {
+  color: var(--secondary-color);
+  font-size: 1.4rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.transcript-note {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.transcript-turn {
+  margin-top: 1.5rem;
+}
+
+.transcript-turn cite {
+  color: var(--primary-color);
+  font-style: normal;
+  font-weight: bold;
+}
+
+.transcript-time {
+  background: none;
+  border: none;
+  color: var(--secondary-color);
+  font: inherit;
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
 /* About page headshot styles */
 img.headshot {
   float: left;
